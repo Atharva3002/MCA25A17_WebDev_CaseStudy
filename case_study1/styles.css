@@ -1,0 +1,98 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header - Flexbox */
+header {
+    background: #333;
+    color: white;
+    padding: 10px 20px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* About */
+.about, .projects, .footer {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Projects Grid */
+.grid-container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+}
+
+/* Project Cards */
+.card {
+    background: #f3f3f3;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Transition */
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+}
+
+/* ===========================
+   Responsive Media Queries
+   =========================== */
+
+/* Mobile (0 - 600px) */
+@media (max-width: 600px) {
+    .nav-links {
+        display: none; /* simple mobile nav */
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr; /* 1 column */
+    }
+}
+
+/* Tablet (600px - 900px) */
+@media (min-width: 600px) and (max-width: 900px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop (900px+) */
+@media (min-width: 900px) {
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

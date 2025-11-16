@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OOP Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Task Manager</h2>
+        <form id="taskForm">
+            <input type="text" id="title" placeholder="Task Title" required>
+            <select id="type">
+                <option value="personal">Personal</option>
+                <option value="work">Work</option>
+            </select>
+            <select id="priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+            <select id="status">
+                <option value="Pending">Pending</option>
+                <option value="Done">Done</option>
+            </select>
+            <input type="text" id="category" placeholder="Category/Project (Work Only)">
+            <input type="text" id="notes" placeholder="Notes (Personal Only)">
+            <button type="submit">Add Task</button>
+        </form>
+        <ul id="taskList"></ul>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
